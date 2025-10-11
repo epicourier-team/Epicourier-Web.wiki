@@ -213,7 +213,7 @@ In your repository → **Settings → Branches → Branch protection rules:**
 
 ## 📚 References
 
-* [[Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)](https://www.conventionalcommits.org/en/v1.0.0/)
-* [[Semantic Versioning 2.0.0](https://semver.org/)](https://semver.org/)
-* [[GitHub Docs: Managing Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
-* [[Atlassian GitFlow Guide](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+* [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)
+* [Semantic Versioning 2.0.0](https://semver.org/)
+* [GitHub Docs: Managing Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
+* [Atlassian GitFlow Guide](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
