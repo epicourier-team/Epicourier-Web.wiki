@@ -1,10 +1,5 @@
-<h1>📝 Commit Message Convention</h1>
-<h2>1. Overview</h2>
-<p>This document defines a consistent and minimal commit message convention for this project.<br>
-All commits must include a clear prefix (<code inline="">feat</code> or <code inline="">fix</code>) and a concise but specific description.<br>
-We <strong>do not use scopes (parentheses)</strong> after the prefix.</p>
-<hr>
-<h2>2. Commit Message Format</h2>
+<h1>Commit Style Guide</h1>
+<h2>✅ Format</h2>
 <pre><code>&lt;type&gt;: &lt;description&gt;
 
 [optional body]
@@ -16,57 +11,37 @@ We <strong>do not use scopes (parentheses)</strong> after the prefix.</p>
 fix: prevent crash when user ID is missing
 </code></pre>
 <hr>
-<h2>3. Allowed Types</h2>
+<h2>🔖 Allowed Types</h2>
 
-Type | Meaning | SemVer Impact
--- | -- | --
-feat | Adds a new feature | MINOR
-fix | Fixes a bug | PATCH
-docs | Documentation only | –
-style | Code style or formatting (no logic change) | –
-refactor | Code improvement without behavior change | –
-test | Add or modify tests | –
-chore | Build, dependency, or config updates | –
+Type | Purpose
+-- | --
+feat | Add a new feature
+fix | Fix a bug
+docs | Documentation updates
+style | Formatting or style only
+refactor | Code improvement (no behavior change)
+test | Add or modify tests
+chore | Config, dependency, or CI updates
 
 
 <hr>
-<h2>7. Recommended Style Summary</h2>
+<h2>🧠 Quick Summary</h2>
 <ul>
 <li>
-<p>Use <strong>lowercase</strong> and <strong>imperative verbs</strong>.</p>
+<p><strong>One purpose per commit</strong></p>
 </li>
 <li>
-<p>Keep the subject line <strong>under 50 characters</strong> when possible.</p>
+<p><strong>Describe what and why</strong></p>
 </li>
 <li>
-<p><strong>Do not use parentheses or scopes</strong> after <code inline="">feat</code> or <code inline="">fix</code>.</p>
+<p><strong>Use body for context, footer for metadata</strong></p>
 </li>
 <li>
-<p>Do <strong>not</strong> end the subject line with a period (<code inline="">.</code>).</p>
-</li>
-<li>
-<p>Leave a blank line before the body or footer.</p>
+<p><strong>Stay consistent</strong> with prefix and format</p>
 </li>
 </ul>
 <hr>
-<h2>8. Example Summary</h2>
-<pre><code class="language-bash"># Add a new feature
-feat: add dark mode toggle in settings
-
-# Fix a bug
-fix: prevent dropdown from closing when clicking inside
-
-# Refactor without behavior change
-refactor: remove redundant helper functions
-
-# Documentation update
-docs: update README with setup instructions
-
-# Configuration or dependency update
-chore: add CI workflow for automated testing
-</code></pre>
-<hr>
-<h2>9. References</h2>
+<h2>📚 Reference</h2>
 <ul>
 <li>
 <p><a href="https://www.conventionalcommits.org/en/v1.0.0/">Conventional Commits 1.0.0</a></p>
@@ -76,22 +51,13 @@ chore: add CI workflow for automated testing
 </li>
 </ul>
 <hr>
-<p>Would you like me to make a <strong>shorter version (one-page style)</strong> for quick reference, like a team cheat sheet (<code inline="">docs/commit-style-guide.md</code>)?</p></body></html>Got it 👍 — here’s an updated version of the Markdown document that **removes the use of parentheses `()` after `feat` or `fix`** and defines a simpler, cleaner convention that matches your preference.
-This version is fully GitHub-Wiki-ready.
+<p>Would you like me to append a small <strong>Git commit template block</strong> at the end (so your team can add it to <code inline="">.gitmessage.txt</code>)?</p></body></html>Excellent catch 👏 — here’s the **updated one-page Markdown guide** that still stays short enough for a GitHub Wiki, but now **includes clear, concise explanations for the `body` and `footer` sections**, with examples.
 
 ---
 
-# 📝 Commit Message Convention
+# 🚀 Commit Style Guide (Cheat Sheet)
 
-## 1. Overview
-
-This document defines a consistent and minimal commit message convention for this project.
-All commits must include a clear prefix (`feat` or `fix`) and a concise but specific description.
-We **do not use scopes (parentheses)** after the prefix.
-
----
-
-## 2. Commit Message Format
+## ✅ Format
 
 ```
 <type>: <description>
@@ -110,64 +76,77 @@ fix: prevent crash when user ID is missing
 
 ---
 
-## 3. Allowed Types
+## 🔖 Allowed Types
 
-| Type         | Meaning                                    | SemVer Impact |
-| ------------ | ------------------------------------------ | ------------- |
-| **feat**     | Adds a new feature                         | MINOR         |
-| **fix**      | Fixes a bug                                | PATCH         |
-| **docs**     | Documentation only                         | –             |
-| **style**    | Code style or formatting (no logic change) | –             |
-| **refactor** | Code improvement without behavior change   | –             |
-| **test**     | Add or modify tests                        | –             |
-| **chore**    | Build, dependency, or config updates       | –             |
-
----
-
-## 4. Writing Rules
-
-1. **Prefix every commit with `feat:` or `fix:`.**
-   Avoid vague words like `update`, `change`, or `improve`.
-
-2. **Descriptions must be short but specific.**
-
-   * Explain what changed and why, in one concise sentence.
-   * Example:
-
-     ```bash
-     fix: handle null user data on profile page
-     ```
-
-3. **Use the imperative mood** (“add,” “remove,” “fix,” not “added,” “removed,” “fixed”).
-
-   * ✅ `feat: add new validation for email input`
-   * ❌ `feat: added new validation for email input`
-
-4. **Body (optional):**
-
-   * Use when context or reasoning is needed.
-   * Leave one blank line before the body.
-
-5. **Footer (optional):**
-
-   * Use for metadata such as breaking changes or issue references.
-   * Example:
-
-     ```
-     BREAKING CHANGE: renamed config field "path" to "src"
-     Refs: #123
-     ```
+| Type         | Purpose                               |
+| ------------ | ------------------------------------- |
+| **feat**     | Add a new feature                     |
+| **fix**      | Fix a bug                             |
+| **docs**     | Documentation updates                 |
+| **style**    | Formatting or style only              |
+| **refactor** | Code improvement (no behavior change) |
+| **test**     | Add or modify tests                   |
+| **chore**    | Config, dependency, or CI updates     |
 
 ---
 
-## 5. Breaking Changes
+## ✏️ Writing Rules
 
-Breaking changes must be explicitly indicated using either:
+* Always start with **`feat:`** or **`fix:`**
+* Keep it **short but specific** (what + why)
+* Use **imperative verbs** (`add`, `remove`, `fix`, not `added` or `fixed`)
+* No parentheses or scopes (❌ `feat(ui):` → ✅ `feat:`)
+* Don’t end with a period (`.`)
+* Use lowercase for everything
 
-* an exclamation mark (`!`) after the type, or
-* a `BREAKING CHANGE:` footer.
+---
 
-**Examples:**
+## 🧩 Body (Optional)
+
+The **body** provides additional context, reasoning, or details
+that help others understand *why* the change was made.
+
+**Tips:**
+
+* Start the body **after one blank line**.
+* Write in full sentences or short paragraphs.
+* Include background, motivation, or side effects if needed.
+
+**Example:**
+
+```bash
+fix: handle null user data on profile page
+
+The API occasionally returns null for user data.
+Added a null check to prevent UI from crashing.
+```
+
+---
+
+## 🧾 Footer (Optional)
+
+Use the **footer** for metadata such as breaking changes, issue references, or reviewers.
+
+**Common tokens:**
+
+* `BREAKING CHANGE:` – for incompatible updates
+* `Refs:` – reference to issues or PRs
+* `Reviewed-by:` – reviewer info
+
+**Example:**
+
+```bash
+feat!: rename /users endpoint to /accounts
+
+BREAKING CHANGE: existing clients must update API path
+Refs: #123
+```
+
+---
+
+## ⚠️ Breaking Changes
+
+Mark major changes using `!` or a `BREAKING CHANGE:` footer.
 
 ```bash
 feat!: change response format to include metadata
@@ -177,63 +156,26 @@ BREAKING CHANGE: response now includes a "meta" field
 
 ---
 
-## 6. Example Comparison
+## ❌ Bad vs ✅ Good
 
-### ❌ Negative Examples
-
-| Commit Message      | What’s Wrong                                          |
-| ------------------- | ----------------------------------------------------- |
-| `update code`       | Too vague — doesn’t describe the change.              |
-| `fix bug`           | Lacks details about the problem.                      |
-| `feat: add feature` | Redundant — “feature” adds no information.            |
-| `fix: typo`         | Minor typo should be labeled as `style:` or `chore:`. |
+| ❌ Bad               | ✅ Good                             |
+| ------------------- | ---------------------------------- |
+| `update code`       | `fix: handle null user data`       |
+| `fix bug`           | `fix: resolve crash on login page` |
+| `feat: add feature` | `feat: support OAuth2 login`       |
 
 ---
 
-### ✅ Good Examples
+## 🧠 Quick Summary
 
-| Commit Message                                 | Explanation                              |
-| ---------------------------------------------- | ---------------------------------------- |
-| `feat: support OAuth2.0 login flow`            | Clearly describes the new functionality. |
-| `fix: resolve infinite redirect on 404 page`   | Specifies both context and issue.        |
-| `refactor: simplify modal component rendering` | Describes an internal improvement.       |
-| `chore: bump axios from 1.3.2 to 1.4.0`        | Indicates dependency update.             |
-| `feat!: rename /users endpoint to /accounts`   | Breaking change clearly marked.          |
+* **One purpose per commit**
+* **Describe what and why**
+* **Use body for context, footer for metadata**
+* **Stay consistent** with prefix and format
 
 ---
 
-## 7. Recommended Style Summary
-
-* Use **lowercase** and **imperative verbs**.
-* Keep the subject line **under 50 characters** when possible.
-* **Do not use parentheses or scopes** after `feat` or `fix`.
-* Do **not** end the subject line with a period (`.`).
-* Leave a blank line before the body or footer.
-
----
-
-## 8. Example Summary
-
-```bash
-# Add a new feature
-feat: add dark mode toggle in settings
-
-# Fix a bug
-fix: prevent dropdown from closing when clicking inside
-
-# Refactor without behavior change
-refactor: remove redundant helper functions
-
-# Documentation update
-docs: update README with setup instructions
-
-# Configuration or dependency update
-chore: add CI workflow for automated testing
-```
-
----
-
-## 9. References
+## 📚 Reference
 
 * [[Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)](https://www.conventionalcommits.org/en/v1.0.0/)
 * [[Semantic Versioning 2.0.0](https://semver.org/)](https://semver.org/)
