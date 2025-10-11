@@ -44,7 +44,7 @@ git checkout -b feature/123-add-login-api
 When the PR is opened, include in the description:
 
 ```
-- close #123
+Fixes #123
 ```
 
 GitHub will automatically link and close that issue once merged.
@@ -100,7 +100,7 @@ git checkout -b feature/123-add-login-api
 * Add description like:
 
   ```
-  - close #123
+  Fixes #123
   ```
 * Wait for 2 approvals + CI pass → merge via GitHub UI.
 
