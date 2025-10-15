@@ -67,6 +67,8 @@ When multiple teams work on a single feature (e.g., backend, frontend, AI model)
    open a **final PR** from `feature/456-user-recommendation` → `main`.
 5. Follow the standard PR rules (2 reviewers, CI pass, merge commit via GitHub UI).
 
+<img alt="git branching workflow" src="https://github.com/user-attachments/assets/79712839-430c-44b9-9de5-b84e47e12a39" />
+
 ---
 
 ### 💡 Example Workflow
