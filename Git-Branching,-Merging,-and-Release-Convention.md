@@ -21,6 +21,12 @@ It follows a **structured GitFlow-inspired** workflow with clear naming, review,
 <type>/<issue-number>-<short-description>
 ```
 
+For large, multi-domain features (e.g., backend + frontend + AI), sub-branches may be created under the main feature branch:
+
+```
+<type>/<issue-number>-<short-description>/<domain>
+```
+
 | Branch Type | Purpose                                 | Example                     |
 | ----------- | --------------------------------------- | --------------------------- |
 | **feature** | Add or modify a feature                 | `feature/123-add-login-api` |
@@ -30,8 +36,38 @@ It follows a **structured GitFlow-inspired** workflow with clear naming, review,
 | **main**    | Stable production branch                | `main`                      |
 
 > 🔹 Always use lowercase and hyphens.
-> 🔹 Include the **issue number** (without `#`) right after the branch type.
+> 🔹 Include the **issue number** (without `#`) immediately after the branch type.
 > 🔹 Avoid special characters like `#`, `_`, or spaces.
+> 🔹 For large features, use the `/domain` suffix to organize sub-branches (e.g., `backend`, `frontend`, `model`, `infra`).
+
+---
+
+### 🧩 Multi-Domain Feature Workflow
+
+When multiple teams work on a single feature (e.g., backend, frontend, AI model):
+
+1. Create a main feature branch:
+
+   ```bash
+   git checkout main
+   git pull
+   git checkout -b feature/456-user-recommendation
+   ```
+2. Each domain creates its own sub-branch from that feature branch:
+
+   ```bash
+   git checkout feature/456-user-recommendation
+   git checkout -b feature/456-user-recommendation/backend
+   git checkout -b feature/456-user-recommendation/frontend
+   git checkout -b feature/456-user-recommendation/model
+   ```
+3. Each domain develops independently and opens a **PR to the parent feature branch**
+   (`feature/456-user-recommendation`), not to `main`.
+4. After all domain branches are merged into the parent feature branch and verified:
+   open a **final PR** from `feature/456-user-recommendation` → `main`.
+5. Follow the standard PR rules (2 reviewers, CI pass, merge commit via GitHub UI).
+
+---
 
 ### 💡 Example Workflow
 
