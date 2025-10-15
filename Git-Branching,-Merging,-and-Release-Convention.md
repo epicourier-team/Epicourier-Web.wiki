@@ -24,16 +24,16 @@ It follows a **structured GitFlow-inspired** workflow with clear naming, review,
 For large, multi-domain features (e.g., backend + frontend + AI), sub-branches may be created under the main feature branch:
 
 ```
-<type>/<issue-number>-<short-description>/<domain>
+<issue-number>-<type>/<short-description>/<domain>
 ```
 
 | Branch Type | Purpose                                 | Example                     |
 | ----------- | --------------------------------------- | --------------------------- |
-| **feature** | Add or modify a feature                 | `feature/123-add-login-api` |
-| **fix**     | Fix a bug or small issue                | `fix/89-handle-null-user`   |
+| **feature** | Add or modify a feature                 | `123-feature/add-login-api` |
+| **fix**     | Fix a bug or small issue                | `89-fix/handle-null-user`   |
 | **release** | Prepare a release (test, docs, cleanup) | `release/1.2.0`             |
-| **hotfix**  | Urgent production fix                   | `hotfix/145-critical-crash` |
-| **main**    | Stable production branch                | `main`                      |
+| **hotfix**  | Urgent production fix                   | `145-hotfix/critical-crash` |
+| **chore**   | Project settings not related to feature development | `18-chore/create-issue-template` |
 
 > 🔹 Always use lowercase and hyphens.
 > 🔹 Include the **issue number** (without `#`) immediately after the branch type.
