@@ -67,7 +67,7 @@ When configuring your deployment:
 * For huggingface, you can just add `backend` folder for version control, using `git subtree`.
 * After successful deployment, you should have swagger ui doc page in `<your-domain>/docs`
 
-<img width="1245" height="704" alt="Screenshot 2025-11-05 at 23 28 47" src="https://github.com/user-attachments/assets/2e97df7c-9f1f-4a00-b5c8-7c7155ac513e" />
+<img alt="swaggerui docs successfully deployed in hugginface" src="https://github.com/user-attachments/assets/2e97df7c-9f1f-4a00-b5c8-7c7155ac513e" />
 [https://epicourierteam-epicourier-backend.hf.space/docs](https://epicourierteam-epicourier-backend.hf.space/docs)
 
 
