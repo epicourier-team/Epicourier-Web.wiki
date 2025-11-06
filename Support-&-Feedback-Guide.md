@@ -1,5 +1,3 @@
-## Support and Feedback
-
 Epicourier provides open channels for both **users** and **developers** to share feedback, report issues, and suggest new features.
 We encourage community participation to improve the project collaboratively.
 
@@ -15,6 +13,9 @@ If you’re a developer who wants to report a bug or request a new feature, plea
 * **General Discussion** – For general questions, architectural discussions, or collaboration topics, please use the [Discussions tab](https://github.com/epicourier-team/Epicourier-Web/discussions).
 
 Before submitting a new issue, please check if a similar one already exists.
+
+#### Subscribe to notifications to changes
+<img width="868" height="405" alt="watch" src="https://github.com/user-attachments/assets/c556cbd9-f966-4f8b-b236-21756e9b2b3a" />
 
 
 ### 🙋‍♀️ For Users
