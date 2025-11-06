@@ -3,7 +3,7 @@ This roadmap outlines completed milestones and upcoming goals.
 
 ---
 
-## ✅ Phase 1 – Completed Milestones (Weeks 1–16)
+## ✅ Phase 1 – Completed Milestones (Weeks 1–4)
 
 | Week           | Milestone                                      | Key Features                                                                                                                    |
 | -------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -18,9 +18,9 @@ This roadmap outlines completed milestones and upcoming goals.
 
 | Month                     | Milestone                    | Description                                                                                               |
 | ------------------------- | ---------------------------- | --------------------------------------------------------------------------------------------------------- |
-| **Month 1 (Weeks 17–20)** | **Monthly Nutrient Summary** | Automatic diet tracking with nutritional trend charts and personalized nutrient insights for each user.   |
-| **Month 2 (Weeks 21–24)** | **Gamified Challenges**      | Introduce badges and rewards for achieving health milestones and eco-friendly meal choices.               |
-| **Month 3 (Weeks 25–28)** | **Smart Cart Integration**   | Implement one-click ingredient ordering system with exact weekly quantities and smart inventory tracking. |
+| **Month 1 (Weeks 5–8)** | **Monthly Nutrient Summary** | Automatic diet tracking with nutritional trend charts and personalized nutrient insights for each user.   |
+| **Month 2 (Weeks 9–12)** | **Gamified Challenges**      | Introduce badges and rewards for achieving health milestones and eco-friendly meal choices.               |
+| **Month 3 (Weeks 13–16)** | **Smart Cart Integration**   | Implement one-click ingredient ordering system with exact weekly quantities and smart inventory tracking. |
 
 ---
 
