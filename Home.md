@@ -31,7 +31,6 @@ Guides to configure your environment and deploy both frontend (Next.js) and back
 Resources for users and developers to share feedback, report issues, or request new features.
 
 * [Support & Feedback Guide](https://github.com/epicourier-team/Epicourier-Web/wiki/Support-&-Feedback-Guide)
-
 * [Governance Model](https://github.com/epicourier-team/Epicourier-Web/wiki/Governance-Model)
 
 
