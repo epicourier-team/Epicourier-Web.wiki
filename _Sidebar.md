@@ -1,10 +1,3 @@
-# 🍽️ Epicourier Wiki
-
-> AI-powered meal planning platform  
-> built with **Next.js**, **FastAPI**, and **Supabase**.
-
----
-
 ## 🧭 Overview
 - [Home](https://github.com/epicourier-team/Epicourier-Web/wiki)
 - [Software Overview](https://github.com/epicourier-team/Epicourier-Web/wiki/Software-Overview)
