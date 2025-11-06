@@ -13,6 +13,8 @@
 
 [Continuous Integration](https://github.com/epicourier-team/Epicourier-Web/wiki/Continuous-Integration)
 
+[Governance Model](https://github.com/epicourier-team/Epicourier-Web/wiki/Governance-Model)
+
 ### 🚀 Deployment
 [Deployment Guide](https://github.com/epicourier-team/Epicourier-Web/wiki/Deployment-Guide)
 
