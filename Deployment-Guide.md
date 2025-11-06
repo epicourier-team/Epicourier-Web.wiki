@@ -68,6 +68,7 @@ When configuring your deployment:
 * After successful deployment, you should have swagger ui doc page in `<your-domain>/docs`
 
 <img alt="swaggerui docs successfully deployed in hugginface" src="https://github.com/user-attachments/assets/2e97df7c-9f1f-4a00-b5c8-7c7155ac513e" />
+
 [https://epicourierteam-epicourier-backend.hf.space/docs](https://epicourierteam-epicourier-backend.hf.space/docs)
 
 
