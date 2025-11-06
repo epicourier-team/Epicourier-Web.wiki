@@ -7,6 +7,7 @@ Here you’ll find development guides, deployment instructions, conventions, and
 Learn about Epicourier’s architecture, key routes, and software structure.
 
 * [Software Overview](https://github.com/epicourier-team/Epicourier-Web/wiki/Software-Overview)
+* [Milestone Roadmap](https://github.com/epicourier-team/Epicourier-Web/wiki/Roadmap)
 
 
 ## 🧑‍💻 Development Guidelines
