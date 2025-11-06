@@ -1,1 +1,41 @@
-Welcome to the Epicourier-Web wiki!
+Welcome to the **Epicourier Project Wiki** — a full-stack AI-powered meal planning platform built with **Next.js**, **FastAPI**, and **Supabase**.
+Here you’ll find development guides, deployment instructions, conventions, and support channels.
+
+
+## 🍽️ Project Overview
+
+Learn about Epicourier’s architecture, key routes, and software structure.
+
+* [Software Overview](https://github.com/epicourier-team/Epicourier-Web/wiki/Software-Overview)
+
+
+## 🧑‍💻 Development Guidelines
+
+Standards and conventions to ensure consistent, maintainable collaboration.
+
+* [Git Branching, Merging, and Release Convention](https://github.com/epicourier-team/Epicourier-Web/wiki/Git-Branching,-Merging,-and-Release-Convention)
+* [Commit Message Convention](https://github.com/epicourier-team/Epicourier-Web/wiki/Commit-message-convention)
+* [Continuous Integration](https://github.com/epicourier-team/Epicourier-Web/wiki/Continuous-Integration)
+
+
+## 🚀 Deployment
+
+Guides to configure your environment and deploy both frontend (Next.js) and backend (FastAPI).
+
+* [Deployment Guide](https://github.com/epicourier-team/Epicourier-Web/wiki/Deployment-Guide)
+
+
+## 💬 Community & Support
+
+Resources for users and developers to share feedback, report issues, or request new features.
+
+* [Support & Feedback Guide](https://github.com/epicourier-team/Epicourier-Web/wiki/Support-&-Feedback-Guide)
+
+
+
+## 🪄 How to Contribute
+
+We welcome community contributions!
+Before submitting pull requests, please read our contribution and commit guidelines.
+
+> 💡 Tip: See “[Commit Message Convention](https://github.com/epicourier-team/Epicourier-Web/wiki/Commit-message-convention)” for writing standardized commits.
