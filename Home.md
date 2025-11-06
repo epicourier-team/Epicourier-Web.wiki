@@ -32,6 +32,8 @@ Resources for users and developers to share feedback, report issues, or request 
 
 * [Support & Feedback Guide](https://github.com/epicourier-team/Epicourier-Web/wiki/Support-&-Feedback-Guide)
 
+* [Governance Model](https://github.com/epicourier-team/Epicourier-Web/wiki/Governance-Model)
+
 
 
 ## 🪄 How to Contribute
