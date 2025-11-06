@@ -56,14 +56,21 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_key
 GEMINI_KEY=your_key
 ```
 
-### 2. Connect the project to [Render](https://render.com/)
+### 2. Connect the project to [HuggingFace](https://huggingface.co/)
 
-We recommend deploying with **Render**, though you can use any other platform that fits your setup.
+We recommend deploying with **HuggingFace Space**, though you can use any other platform that fits your setup.
 
 When configuring your deployment:
 
 * Add the environment variables listed above to your platform settings.
 * Set the root directory to **`backend`**.
+* For huggingface, you can just add `backend` folder for version control, using `git subtree`.
+* After successful deployment, you should have swagger ui doc page in `<your-domain>/docs`
+
+<img width="1245" height="704" alt="Screenshot 2025-11-05 at 23 28 47" src="https://github.com/user-attachments/assets/2e97df7c-9f1f-4a00-b5c8-7c7155ac513e" />
+[https://epicourierteam-epicourier-backend.hf.space/docs](https://epicourierteam-epicourier-backend.hf.space/docs)
+
+
 
 
 ### ✅ Additional Notes
