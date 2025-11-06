@@ -1,5 +1,3 @@
-## Software Overview
-
 Epicourier is a full-stack web application that provides personalized meal planning, recipe recommendations, and nutrition tracking.
 It consists of a Next.js frontend and a FastAPI backend, connected through Supabase as the primary database.
 
