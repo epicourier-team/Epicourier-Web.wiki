@@ -13,6 +13,8 @@
 ### 🧑‍💻 Development
 [Git Branching, Merging, and Release Convention](https://github.com/epicourier-team/Epicourier-Web/wiki/Git-Branching,-Merging,-and-Release-Convention)
 
+[Troubleshooting Guide](https://github.com/epicourier-team/Epicourier-Web/wiki/Troubleshooting-Guide)
+
 [Commit Message Convention](https://github.com/epicourier-team/Epicourier-Web/wiki/Commit-message-convention)
 
 [Continuous Integration](https://github.com/epicourier-team/Epicourier-Web/wiki/Continuous-Integration)
