@@ -86,3 +86,4 @@ The feature was merged and deployed in version **v0.2.0**.
 | [Install Guide](https://github.com/epicourier-team/Epicourier-Web/blob/main/INSTALL.md)         | Instructions for setting up the development environment  |
 | [Deployment Guide](https://github.com/epicourier-team/Epicourier-Web/wiki/Deployment-Guide)     | Learn how to deploy Epicourier on Vercel and Supabase    |
 | [Contribution Guide](https://github.com/epicourier-team/Epicourier-Web/blob/main/CONTRIBUTE.md) | How to contribute to Epicourier’s open-source ecosystem  |
+| [Success Stories](https://github.com/epicourier-team/Epicourier-Web/wiki/Success-Stories) | How Epicourier is changing the individual and society |
