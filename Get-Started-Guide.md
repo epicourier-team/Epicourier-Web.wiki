@@ -53,6 +53,8 @@ At **/dashboard/recommender**, experience the **AI Meal Recommender**:
 | 🌱 **Eco-conscious cook** | Filter recipes by “Green Score” and monitor your sustainable choices         |
 | 🍽 **Busy professional**  | Plan all meals for the week on Sunday using the Calendar view                |
 
+Interested? For further details, please refer to this wiki : [Case Studies](https://github.com/epicourier-team/Epicourier-Web/wiki/Case-Studies)
+
 ---
 
 ## 📘 Additional Documentation
