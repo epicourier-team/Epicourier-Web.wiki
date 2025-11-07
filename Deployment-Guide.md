@@ -1,81 +1,149 @@
-## Supabase Database Setup
+# 🥗 Epicourier Backend Deployment Guide (with ngrok)
 
-### 1. Create a [Supabase](https://supabase.com/) account
+This document explains how to connect your **Next.js frontend** with the **FastAPI backend** using a **local + ngrok** setup.
+This approach allows developers to work locally while still testing production-like integrations without deploying to external platforms such as Vercel or Hugging Face.
 
-Choose a payment plan that fits your needs.
-We highly recommend using Supabase as the database service, but you can fork and modify the code to support other database platforms if desired.
+---
 
-### 2. Upload the database schema
+## 🧩 Supabase Database Setup
 
-Refer to the schema discussion:
-[https://github.com/epicourier-team/Epicourier-Web/discussions/45](https://github.com/epicourier-team/Epicourier-Web/discussions/45)
+### 1️⃣ Create a [Supabase](https://supabase.com/) account
 
-### 3. Build the recipe and ingredient database
+Choose any free or paid plan.
+Supabase will serve as the main database for storing recipe, ingredient, and tag data.
 
-Follow the data pipeline guide to construct the recipe and ingredient tables:
-[https://github.com/epicourier-team/Epicourier-Web/blob/main/data/README.md](https://github.com/epicourier-team/Epicourier-Web/blob/main/data/README.md)
+---
 
-### 4. Upload CSV files to Supabase
+### 2️⃣ Upload the database schema
 
-Supabase supports bulk CSV uploads.
-Be sure to upload tables in the correct order, considering foreign key dependencies.
-For example, rows in the `recipe_ingredient_map` table must be inserted **after** uploading both the `recipe` and `ingredient` tables.
+Refer to the schema discussion below for the latest table definitions and relationships:
+📎 [Schema Discussion #45](https://github.com/epicourier-team/Epicourier-Web/discussions/45)
 
+---
 
-## Deploying the Next.js Project
+### 3️⃣ Build the recipe and ingredient database
 
-### 1. Configure environment variables
+Follow the data pipeline guide to prepare and format your data:
+📄 [Data README](https://github.com/epicourier-team/Epicourier-Web/blob/main/data/README.md)
 
-Create a `.env` file under the `web/` directory and set your Supabase API keys:
+---
 
-```bash
-NEXT_PUBLIC_SUPABASE_URL=your_key
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your_key
-SUPABASE_SERVICE_ROLE_KEY=your_key
-```
+### 4️⃣ Upload CSV files to Supabase
 
-### 2. Connect the project to [Vercel](https://vercel.com/)
+Supabase supports direct CSV uploads.
 
-We recommend deploying with **Vercel**, though you can use any other platform that suits your needs.
+⚠️ **Upload order matters** — follow foreign key dependencies carefully:
 
-When configuring your deployment:
+1. `Ingredient`
+2. `Recipe`
+3. `Recipe-Ingredient_Map`
+4. `RecipeTag`
+5. `Recipe-Tag_Map`
 
-* Add the environment variables listed above to your platform settings.
-* Set the root directory to **`web`**.
+---
 
+## 💻 Running the FastAPI Backend Locally
 
-## Deploying the FastAPI Project
+### 1️⃣ Configure environment variables
 
-### 1. Configure environment variables
-
-Create a `.env` file under the `backend/` directory and set your Supabase and Gemini API keys:
+Create a `.env` file inside the `backend/` directory:
 
 ```bash
-NEXT_PUBLIC_SUPABASE_URL=your_key
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your_key
-GEMINI_KEY=your_key
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+GEMINI_KEY=your_gemini_api_key
+
+# For frontend access (use localhost for local dev)
+BACKEND_URL=http://localhost:8000
 ```
 
-### 2. Connect the project to [HuggingFace](https://huggingface.co/)
+> ⚠️ Never commit `.env` to GitHub.
+> Keep it listed in `.gitignore`.
 
-We recommend deploying with **HuggingFace Space**, though you can use any other platform that fits your setup.
+---
 
-When configuring your deployment:
+### 2️⃣ Start the FastAPI server
 
-* Add the environment variables listed above to your platform settings.
-* Set the root directory to **`backend`**.
-* For huggingface, you can just add `backend` folder for version control, using `git subtree`.
-* After successful deployment, you should have swagger ui doc page in `<your-domain>/docs`
+Option A — using Makefile:
 
-<img alt="swaggerui docs successfully deployed in hugginface" src="https://github.com/user-attachments/assets/2e97df7c-9f1f-4a00-b5c8-7c7155ac513e" />
+```bash
+make dev
+```
 
-[https://epicourierteam-epicourier-backend.hf.space/docs](https://epicourierteam-epicourier-backend.hf.space/docs)
+Option B — manually:
 
+```bash
+python -m uvicorn api.index:app --reload --host 0.0.0.0 --port 8000
+```
 
+Now the backend should be live at:
+👉 [http://localhost:8000/docs](http://localhost:8000/docs)
 
+---
 
-### ✅ Additional Notes
+## 🌐 Exposing Your Backend with ngrok
 
-* Ensure the **frontend (Next.js)** and **backend (FastAPI)** are both live before testing endpoints.
-* Supabase and Gemini API keys must remain **private**; never commit `.env` files to your repository.
-* If deployment fails, check environment variable scopes and project root paths.
+To let your frontend or teammates access your local backend remotely,
+you can use **ngrok** to create a secure, temporary public URL.
+
+### 1️⃣ Install and run ngrok
+
+```bash
+ngrok http 8000
+```
+
+You’ll see output like:
+
+```
+Forwarding  https://f3a2-98-115-12-44.ngrok-free.app -> http://localhost:8000
+```
+
+---
+
+### 2️⃣ Update your `.env` file
+
+Edit the `BACKEND_URL` in your `web/.env` file to match the ngrok URL:
+
+```bash
+BACKEND_URL=https://f3a2-98-115-12-44.ngrok-free.app
+```
+
+This allows the **Next.js frontend** to connect to your backend running on your local machine through the tunnel.
+
+If you are using deployed Next.js frontend to connect to server, you should set environment variable in the deployment platform.
+
+---
+
+### 3️⃣ Verify your setup
+
+Start your frontend (`npm run dev`) and open the app.
+Your requests to `BACKEND_URL` should now be routed through the ngrok tunnel.
+
+You can also test directly in your browser:
+
+```
+https://f3a2-98-115-12-44.ngrok-free.app/docs
+```
+
+---
+
+### ⚙️ Notes
+
+| Item                 | Description                                                                        |
+| -------------------- | ---------------------------------------------------------------------------------- |
+| **Session Expiry**   | ngrok free URLs expire after ~8 hours. Restart ngrok to get a new one.             |
+| **Environment Sync** | Update `BACKEND_URL` each time you restart ngrok.                                  |
+| **Security**         | Avoid sharing your ngrok URL publicly. It gives open access to your local backend. |
+| **Permanent URLs**   | For persistent access, consider deploying to Render, Railway, or Cloud Run later.  |
+
+---
+
+## ✅ Quick Recap
+
+| Task                | Command                                                                    |
+| ------------------- | -------------------------------------------------------------------------- |
+| Run backend locally | `python -m uvicorn api.index:app --reload --port 8000`                     |
+| Start ngrok tunnel  | `ngrok http 8000`                                                          |
+| Update environment  | Edit `BACKEND_URL` in `.env`                                               |
+| Access API docs     | [http://localhost:8000/docs](http://localhost:8000/docs) or your ngrok URL |
+
